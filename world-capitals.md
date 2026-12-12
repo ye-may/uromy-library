@@ -1,1171 +1,1171 @@
 ---
-![Flag of Afghanistan](flags/af.png)
-
-What is the capital of Afghanistan?
+| ![Flag of Afghanistan](flags/af.png)
+| 
+| What is the capital of Afghanistan?
 |---
-Kabul
+| Kabul
 ---
-![Flag of Albania](flags/al.png)
-
-What is the capital of Albania?
+| ![Flag of Albania](flags/al.png)
+| 
+| What is the capital of Albania?
 |---
-Tirana
+| Tirana
 ---
-![Flag of Algeria](flags/dz.png)
-
-What is the capital of Algeria?
+| ![Flag of Algeria](flags/dz.png)
+| 
+| What is the capital of Algeria?
 |---
-Algiers
+| Algiers
 ---
-![Flag of Andorra](flags/ad.png)
-
-What is the capital of Andorra?
+| ![Flag of Andorra](flags/ad.png)
+| 
+| What is the capital of Andorra?
 |---
-Andorra la Vella
+| Andorra la Vella
 ---
-![Flag of Angola](flags/ao.png)
-
-What is the capital of Angola?
+| ![Flag of Angola](flags/ao.png)
+| 
+| What is the capital of Angola?
 |---
-Luanda
+| Luanda
 ---
-![Flag of Antigua and Barbuda](flags/ag.png)
-
-What is the capital of Antigua and Barbuda?
+| ![Flag of Antigua and Barbuda](flags/ag.png)
+| 
+| What is the capital of Antigua and Barbuda?
 |---
-St. John's
+| St. John's
 ---
-![Flag of Argentina](flags/ar.png)
-
-What is the capital of Argentina?
+| ![Flag of Argentina](flags/ar.png)
+| 
+| What is the capital of Argentina?
 |---
-Buenos Aires
+| Buenos Aires
 ---
-![Flag of Armenia](flags/am.png)
-
-What is the capital of Armenia?
+| ![Flag of Armenia](flags/am.png)
+| 
+| What is the capital of Armenia?
 |---
-Yerevan
+| Yerevan
 ---
-![Flag of Australia](flags/au.png)
-
-What is the capital of Australia?
+| ![Flag of Australia](flags/au.png)
+| 
+| What is the capital of Australia?
 |---
-Canberra
+| Canberra
 ---
-![Flag of Austria](flags/at.png)
-
-What is the capital of Austria?
+| ![Flag of Austria](flags/at.png)
+| 
+| What is the capital of Austria?
 |---
-Vienna
+| Vienna
 ---
-![Flag of Azerbaijan](flags/az.png)
-
-What is the capital of Azerbaijan?
+| ![Flag of Azerbaijan](flags/az.png)
+| 
+| What is the capital of Azerbaijan?
 |---
-Baku
+| Baku
 ---
-![Flag of Bahamas](flags/bs.png)
-
-What is the capital of Bahamas?
+| ![Flag of Bahamas](flags/bs.png)
+| 
+| What is the capital of Bahamas?
 |---
-Nassau
+| Nassau
 ---
-![Flag of Bahrain](flags/bh.png)
-
-What is the capital of Bahrain?
+| ![Flag of Bahrain](flags/bh.png)
+| 
+| What is the capital of Bahrain?
 |---
-Manama
+| Manama
 ---
-![Flag of Bangladesh](flags/bd.png)
-
-What is the capital of Bangladesh?
+| ![Flag of Bangladesh](flags/bd.png)
+| 
+| What is the capital of Bangladesh?
 |---
-Dhaka
+| Dhaka
 ---
-![Flag of Barbados](flags/bb.png)
-
-What is the capital of Barbados?
+| ![Flag of Barbados](flags/bb.png)
+| 
+| What is the capital of Barbados?
 |---
-Bridgetown
+| Bridgetown
 ---
-![Flag of Belarus](flags/by.png)
-
-What is the capital of Belarus?
+| ![Flag of Belarus](flags/by.png)
+| 
+| What is the capital of Belarus?
 |---
-Minsk
+| Minsk
 ---
-![Flag of Belgium](flags/be.png)
-
-What is the capital of Belgium?
+| ![Flag of Belgium](flags/be.png)
+| 
+| What is the capital of Belgium?
 |---
-Brussels
+| Brussels
 ---
-![Flag of Belize](flags/bz.png)
-
-What is the capital of Belize?
+| ![Flag of Belize](flags/bz.png)
+| 
+| What is the capital of Belize?
 |---
-Belmopan
+| Belmopan
 ---
-![Flag of Benin](flags/bj.png)
-
-What is the capital of Benin?
+| ![Flag of Benin](flags/bj.png)
+| 
+| What is the capital of Benin?
 |---
-Porto-Novo (official capital); Cotonou is the seat of government
+| Porto-Novo (official capital); Cotonou is the seat of government
 ---
-![Flag of Bhutan](flags/bt.png)
-
-What is the capital of Bhutan?
+| ![Flag of Bhutan](flags/bt.png)
+| 
+| What is the capital of Bhutan?
 |---
-Thimphu
+| Thimphu
 ---
-![Flag of Bolivia](flags/bo.png)
-
-What is the capital of Bolivia?
+| ![Flag of Bolivia](flags/bo.png)
+| 
+| What is the capital of Bolivia?
 |---
-Sucre (constitutional capital); La Paz is the seat of government
+| Sucre (constitutional capital); La Paz is the seat of government
 ---
-![Flag of Bosnia and Herzegovina](flags/ba.png)
-
-What is the capital of Bosnia and Herzegovina?
+| ![Flag of Bosnia and Herzegovina](flags/ba.png)
+| 
+| What is the capital of Bosnia and Herzegovina?
 |---
-Sarajevo
+| Sarajevo
 ---
-![Flag of Botswana](flags/bw.png)
-
-What is the capital of Botswana?
+| ![Flag of Botswana](flags/bw.png)
+| 
+| What is the capital of Botswana?
 |---
-Gaborone
+| Gaborone
 ---
-![Flag of Brazil](flags/br.png)
-
-What is the capital of Brazil?
+| ![Flag of Brazil](flags/br.png)
+| 
+| What is the capital of Brazil?
 |---
-Brasília
+| Brasília
 ---
-![Flag of Brunei](flags/bn.png)
-
-What is the capital of Brunei?
+| ![Flag of Brunei](flags/bn.png)
+| 
+| What is the capital of Brunei?
 |---
-Bandar Seri Begawan
+| Bandar Seri Begawan
 ---
-![Flag of Bulgaria](flags/bg.png)
-
-What is the capital of Bulgaria?
+| ![Flag of Bulgaria](flags/bg.png)
+| 
+| What is the capital of Bulgaria?
 |---
-Sofia
+| Sofia
 ---
-![Flag of Burkina Faso](flags/bf.png)
-
-What is the capital of Burkina Faso?
+| ![Flag of Burkina Faso](flags/bf.png)
+| 
+| What is the capital of Burkina Faso?
 |---
-Ouagadougou
+| Ouagadougou
 ---
-![Flag of Burundi](flags/bi.png)
-
-What is the capital of Burundi?
+| ![Flag of Burundi](flags/bi.png)
+| 
+| What is the capital of Burundi?
 |---
-Gitega
+| Gitega
 ---
-![Flag of Cabo Verde](flags/cv.png)
-
-What is the capital of Cabo Verde?
+| ![Flag of Cabo Verde](flags/cv.png)
+| 
+| What is the capital of Cabo Verde?
 |---
-Praia
+| Praia
 ---
-![Flag of Cambodia](flags/kh.png)
-
-What is the capital of Cambodia?
+| ![Flag of Cambodia](flags/kh.png)
+| 
+| What is the capital of Cambodia?
 |---
-Phnom Penh
+| Phnom Penh
 ---
-![Flag of Cameroon](flags/cm.png)
-
-What is the capital of Cameroon?
+| ![Flag of Cameroon](flags/cm.png)
+| 
+| What is the capital of Cameroon?
 |---
-Yaoundé
+| Yaoundé
 ---
-![Flag of Canada](flags/ca.png)
-
-What is the capital of Canada?
+| ![Flag of Canada](flags/ca.png)
+| 
+| What is the capital of Canada?
 |---
-Ottawa
+| Ottawa
 ---
-![Flag of Central African Republic](flags/cf.png)
-
-What is the capital of Central African Republic?
+| ![Flag of Central African Republic](flags/cf.png)
+| 
+| What is the capital of Central African Republic?
 |---
-Bangui
+| Bangui
 ---
-![Flag of Chad](flags/td.png)
-
-What is the capital of Chad?
+| ![Flag of Chad](flags/td.png)
+| 
+| What is the capital of Chad?
 |---
-N'Djamena
+| N'Djamena
 ---
-![Flag of Chile](flags/cl.png)
-
-What is the capital of Chile?
+| ![Flag of Chile](flags/cl.png)
+| 
+| What is the capital of Chile?
 |---
-Santiago
+| Santiago
 ---
-![Flag of China](flags/cn.png)
-
-What is the capital of China?
+| ![Flag of China](flags/cn.png)
+| 
+| What is the capital of China?
 |---
-Beijing
+| Beijing
 ---
-![Flag of Colombia](flags/co.png)
-
-What is the capital of Colombia?
+| ![Flag of Colombia](flags/co.png)
+| 
+| What is the capital of Colombia?
 |---
-Bogotá
+| Bogotá
 ---
-![Flag of Comoros](flags/km.png)
-
-What is the capital of Comoros?
+| ![Flag of Comoros](flags/km.png)
+| 
+| What is the capital of Comoros?
 |---
-Moroni
+| Moroni
 ---
-![Flag of Costa Rica](flags/cr.png)
-
-What is the capital of Costa Rica?
+| ![Flag of Costa Rica](flags/cr.png)
+| 
+| What is the capital of Costa Rica?
 |---
-San José
+| San José
 ---
-![Flag of Côte d’Ivoire](flags/ci.png)
-
-What is the capital of Côte d’Ivoire?
+| ![Flag of Côte d’Ivoire](flags/ci.png)
+| 
+| What is the capital of Côte d’Ivoire?
 |---
-Yamoussoukro
+| Yamoussoukro
 ---
-![Flag of Croatia](flags/hr.png)
-
-What is the capital of Croatia?
+| ![Flag of Croatia](flags/hr.png)
+| 
+| What is the capital of Croatia?
 |---
-Zagreb
+| Zagreb
 ---
-![Flag of Cuba](flags/cu.png)
-
-What is the capital of Cuba?
+| ![Flag of Cuba](flags/cu.png)
+| 
+| What is the capital of Cuba?
 |---
-Havana
+| Havana
 ---
-![Flag of Cyprus](flags/cy.png)
-
-What is the capital of Cyprus?
+| ![Flag of Cyprus](flags/cy.png)
+| 
+| What is the capital of Cyprus?
 |---
-Nicosia
+| Nicosia
 ---
-![Flag of Czechia](flags/cz.png)
-
-What is the capital of Czechia?
+| ![Flag of Czechia](flags/cz.png)
+| 
+| What is the capital of Czechia?
 |---
-Prague
+| Prague
 ---
-![Flag of Democratic Republic of the Congo](flags/cd.png)
-
-What is the capital of Democratic Republic of the Congo?
+| ![Flag of Democratic Republic of the Congo](flags/cd.png)
+| 
+| What is the capital of Democratic Republic of the Congo?
 |---
-Kinshasa
+| Kinshasa
 ---
-![Flag of Denmark](flags/dk.png)
-
-What is the capital of Denmark?
+| ![Flag of Denmark](flags/dk.png)
+| 
+| What is the capital of Denmark?
 |---
-Copenhagen
+| Copenhagen
 ---
-![Flag of Djibouti](flags/dj.png)
-
-What is the capital of Djibouti?
+| ![Flag of Djibouti](flags/dj.png)
+| 
+| What is the capital of Djibouti?
 |---
-Djibouti
+| Djibouti
 ---
-![Flag of Dominica](flags/dm.png)
-
-What is the capital of Dominica?
+| ![Flag of Dominica](flags/dm.png)
+| 
+| What is the capital of Dominica?
 |---
-Roseau
+| Roseau
 ---
-![Flag of Dominican Republic](flags/do.png)
-
-What is the capital of Dominican Republic?
+| ![Flag of Dominican Republic](flags/do.png)
+| 
+| What is the capital of Dominican Republic?
 |---
-Santo Domingo
+| Santo Domingo
 ---
-![Flag of Ecuador](flags/ec.png)
-
-What is the capital of Ecuador?
+| ![Flag of Ecuador](flags/ec.png)
+| 
+| What is the capital of Ecuador?
 |---
-Quito
+| Quito
 ---
-![Flag of Egypt](flags/eg.png)
-
-What is the capital of Egypt?
+| ![Flag of Egypt](flags/eg.png)
+| 
+| What is the capital of Egypt?
 |---
-Cairo
+| Cairo
 ---
-![Flag of El Salvador](flags/sv.png)
-
-What is the capital of El Salvador?
+| ![Flag of El Salvador](flags/sv.png)
+| 
+| What is the capital of El Salvador?
 |---
-San Salvador
+| San Salvador
 ---
-![Flag of Equatorial Guinea](flags/gq.png)
-
-What is the capital of Equatorial Guinea?
+| ![Flag of Equatorial Guinea](flags/gq.png)
+| 
+| What is the capital of Equatorial Guinea?
 |---
-Ciudad de la Paz (designated capital in 2026)
+| Ciudad de la Paz (designated capital in 2026)
 ---
-![Flag of Eritrea](flags/er.png)
-
-What is the capital of Eritrea?
+| ![Flag of Eritrea](flags/er.png)
+| 
+| What is the capital of Eritrea?
 |---
-Asmara
+| Asmara
 ---
-![Flag of Estonia](flags/ee.png)
-
-What is the capital of Estonia?
+| ![Flag of Estonia](flags/ee.png)
+| 
+| What is the capital of Estonia?
 |---
-Tallinn
+| Tallinn
 ---
-![Flag of Eswatini](flags/sz.png)
-
-What is the capital of Eswatini?
+| ![Flag of Eswatini](flags/sz.png)
+| 
+| What is the capital of Eswatini?
 |---
-Mbabane (administrative); Lobamba (legislative and royal)
+| Mbabane (administrative); Lobamba (legislative and royal)
 ---
-![Flag of Ethiopia](flags/et.png)
-
-What is the capital of Ethiopia?
+| ![Flag of Ethiopia](flags/et.png)
+| 
+| What is the capital of Ethiopia?
 |---
-Addis Ababa
+| Addis Ababa
 ---
-![Flag of Federated States of Micronesia](flags/fm.png)
-
-What is the capital of Federated States of Micronesia?
+| ![Flag of Federated States of Micronesia](flags/fm.png)
+| 
+| What is the capital of Federated States of Micronesia?
 |---
-Palikir
+| Palikir
 ---
-![Flag of Fiji](flags/fj.png)
-
-What is the capital of Fiji?
+| ![Flag of Fiji](flags/fj.png)
+| 
+| What is the capital of Fiji?
 |---
-Suva
+| Suva
 ---
-![Flag of Finland](flags/fi.png)
-
-What is the capital of Finland?
+| ![Flag of Finland](flags/fi.png)
+| 
+| What is the capital of Finland?
 |---
-Helsinki
+| Helsinki
 ---
-![Flag of France](flags/fr.png)
-
-What is the capital of France?
+| ![Flag of France](flags/fr.png)
+| 
+| What is the capital of France?
 |---
-Paris
+| Paris
 ---
-![Flag of Gabon](flags/ga.png)
-
-What is the capital of Gabon?
+| ![Flag of Gabon](flags/ga.png)
+| 
+| What is the capital of Gabon?
 |---
-Libreville
+| Libreville
 ---
-![Flag of Georgia](flags/ge.png)
-
-What is the capital of Georgia?
+| ![Flag of Georgia](flags/ge.png)
+| 
+| What is the capital of Georgia?
 |---
-Tbilisi
+| Tbilisi
 ---
-![Flag of Germany](flags/de.png)
-
-What is the capital of Germany?
+| ![Flag of Germany](flags/de.png)
+| 
+| What is the capital of Germany?
 |---
-Berlin
+| Berlin
 ---
-![Flag of Ghana](flags/gh.png)
-
-What is the capital of Ghana?
+| ![Flag of Ghana](flags/gh.png)
+| 
+| What is the capital of Ghana?
 |---
-Accra
+| Accra
 ---
-![Flag of Greece](flags/gr.png)
-
-What is the capital of Greece?
+| ![Flag of Greece](flags/gr.png)
+| 
+| What is the capital of Greece?
 |---
-Athens
+| Athens
 ---
-![Flag of Grenada](flags/gd.png)
-
-What is the capital of Grenada?
+| ![Flag of Grenada](flags/gd.png)
+| 
+| What is the capital of Grenada?
 |---
-St. George's
+| St. George's
 ---
-![Flag of Guatemala](flags/gt.png)
-
-What is the capital of Guatemala?
+| ![Flag of Guatemala](flags/gt.png)
+| 
+| What is the capital of Guatemala?
 |---
-Guatemala City
+| Guatemala City
 ---
-![Flag of Guinea-Bissau](flags/gw.png)
-
-What is the capital of Guinea-Bissau?
+| ![Flag of Guinea-Bissau](flags/gw.png)
+| 
+| What is the capital of Guinea-Bissau?
 |---
-Bissau
+| Bissau
 ---
-![Flag of Guinea](flags/gn.png)
-
-What is the capital of Guinea?
+| ![Flag of Guinea](flags/gn.png)
+| 
+| What is the capital of Guinea?
 |---
-Conakry
+| Conakry
 ---
-![Flag of Guyana](flags/gy.png)
-
-What is the capital of Guyana?
+| ![Flag of Guyana](flags/gy.png)
+| 
+| What is the capital of Guyana?
 |---
-Georgetown
+| Georgetown
 ---
-![Flag of Haiti](flags/ht.png)
-
-What is the capital of Haiti?
+| ![Flag of Haiti](flags/ht.png)
+| 
+| What is the capital of Haiti?
 |---
-Port-au-Prince
+| Port-au-Prince
 ---
-![Flag of Vatican City](flags/va.png)
-
-What is the capital of Holy See (Vatican City)?
+| ![Flag of Vatican City](flags/va.png)
+| 
+| What is the capital of Holy See (Vatican City)?
 |---
-Vatican City
+| Vatican City
 ---
-![Flag of Honduras](flags/hn.png)
-
-What is the capital of Honduras?
+| ![Flag of Honduras](flags/hn.png)
+| 
+| What is the capital of Honduras?
 |---
-Tegucigalpa
+| Tegucigalpa
 ---
-![Flag of Hungary](flags/hu.png)
-
-What is the capital of Hungary?
+| ![Flag of Hungary](flags/hu.png)
+| 
+| What is the capital of Hungary?
 |---
-Budapest
+| Budapest
 ---
-![Flag of Iceland](flags/is.png)
-
-What is the capital of Iceland?
+| ![Flag of Iceland](flags/is.png)
+| 
+| What is the capital of Iceland?
 |---
-Reykjavík
+| Reykjavík
 ---
-![Flag of India](flags/in.png)
-
-What is the capital of India?
+| ![Flag of India](flags/in.png)
+| 
+| What is the capital of India?
 |---
-New Delhi
+| New Delhi
 ---
-![Flag of Indonesia](flags/id.png)
-
-What is the capital of Indonesia?
+| ![Flag of Indonesia](flags/id.png)
+| 
+| What is the capital of Indonesia?
 |---
-Jakarta (Nusantara has not replaced it as capital)
+| Jakarta (Nusantara has not replaced it as capital)
 ---
-![Flag of Iran](flags/ir.png)
-
-What is the capital of Iran?
+| ![Flag of Iran](flags/ir.png)
+| 
+| What is the capital of Iran?
 |---
-Tehran
+| Tehran
 ---
-![Flag of Iraq](flags/iq.png)
-
-What is the capital of Iraq?
+| ![Flag of Iraq](flags/iq.png)
+| 
+| What is the capital of Iraq?
 |---
-Baghdad
+| Baghdad
 ---
-![Flag of Ireland](flags/ie.png)
-
-What is the capital of Ireland?
+| ![Flag of Ireland](flags/ie.png)
+| 
+| What is the capital of Ireland?
 |---
-Dublin
+| Dublin
 ---
-![Flag of Israel](flags/il.png)
-
-What is the capital of Israel?
+| ![Flag of Israel](flags/il.png)
+| 
+| What is the capital of Israel?
 |---
-Jerusalem (Israel’s declared capital; its international status is disputed)
+| Jerusalem (Israel’s declared capital; its international status is disputed)
 ---
-![Flag of Italy](flags/it.png)
-
-What is the capital of Italy?
+| ![Flag of Italy](flags/it.png)
+| 
+| What is the capital of Italy?
 |---
-Rome
+| Rome
 ---
-![Flag of Jamaica](flags/jm.png)
-
-What is the capital of Jamaica?
+| ![Flag of Jamaica](flags/jm.png)
+| 
+| What is the capital of Jamaica?
 |---
-Kingston
+| Kingston
 ---
-![Flag of Japan](flags/jp.png)
-
-What is the capital of Japan?
+| ![Flag of Japan](flags/jp.png)
+| 
+| What is the capital of Japan?
 |---
-Tokyo
+| Tokyo
 ---
-![Flag of Jordan](flags/jo.png)
-
-What is the capital of Jordan?
+| ![Flag of Jordan](flags/jo.png)
+| 
+| What is the capital of Jordan?
 |---
-Amman
+| Amman
 ---
-![Flag of Kazakhstan](flags/kz.png)
-
-What is the capital of Kazakhstan?
+| ![Flag of Kazakhstan](flags/kz.png)
+| 
+| What is the capital of Kazakhstan?
 |---
-Astana
+| Astana
 ---
-![Flag of Kenya](flags/ke.png)
-
-What is the capital of Kenya?
+| ![Flag of Kenya](flags/ke.png)
+| 
+| What is the capital of Kenya?
 |---
-Nairobi
+| Nairobi
 ---
-![Flag of Kiribati](flags/ki.png)
-
-What is the capital of Kiribati?
+| ![Flag of Kiribati](flags/ki.png)
+| 
+| What is the capital of Kiribati?
 |---
-South Tarawa
+| South Tarawa
 ---
-![Flag of Kuwait](flags/kw.png)
-
-What is the capital of Kuwait?
+| ![Flag of Kuwait](flags/kw.png)
+| 
+| What is the capital of Kuwait?
 |---
-Kuwait City
+| Kuwait City
 ---
-![Flag of Kyrgyzstan](flags/kg.png)
-
-What is the capital of Kyrgyzstan?
+| ![Flag of Kyrgyzstan](flags/kg.png)
+| 
+| What is the capital of Kyrgyzstan?
 |---
-Bishkek
+| Bishkek
 ---
-![Flag of Laos](flags/la.png)
-
-What is the capital of Laos?
+| ![Flag of Laos](flags/la.png)
+| 
+| What is the capital of Laos?
 |---
-Vientiane
+| Vientiane
 ---
-![Flag of Latvia](flags/lv.png)
-
-What is the capital of Latvia?
+| ![Flag of Latvia](flags/lv.png)
+| 
+| What is the capital of Latvia?
 |---
-Riga
+| Riga
 ---
-![Flag of Lebanon](flags/lb.png)
-
-What is the capital of Lebanon?
+| ![Flag of Lebanon](flags/lb.png)
+| 
+| What is the capital of Lebanon?
 |---
-Beirut
+| Beirut
 ---
-![Flag of Lesotho](flags/ls.png)
-
-What is the capital of Lesotho?
+| ![Flag of Lesotho](flags/ls.png)
+| 
+| What is the capital of Lesotho?
 |---
-Maseru
+| Maseru
 ---
-![Flag of Liberia](flags/lr.png)
-
-What is the capital of Liberia?
+| ![Flag of Liberia](flags/lr.png)
+| 
+| What is the capital of Liberia?
 |---
-Monrovia
+| Monrovia
 ---
-![Flag of Libya](flags/ly.png)
-
-What is the capital of Libya?
+| ![Flag of Libya](flags/ly.png)
+| 
+| What is the capital of Libya?
 |---
-Tripoli
+| Tripoli
 ---
-![Flag of Liechtenstein](flags/li.png)
-
-What is the capital of Liechtenstein?
+| ![Flag of Liechtenstein](flags/li.png)
+| 
+| What is the capital of Liechtenstein?
 |---
-Vaduz
+| Vaduz
 ---
-![Flag of Lithuania](flags/lt.png)
-
-What is the capital of Lithuania?
+| ![Flag of Lithuania](flags/lt.png)
+| 
+| What is the capital of Lithuania?
 |---
-Vilnius
+| Vilnius
 ---
-![Flag of Luxembourg](flags/lu.png)
-
-What is the capital of Luxembourg?
+| ![Flag of Luxembourg](flags/lu.png)
+| 
+| What is the capital of Luxembourg?
 |---
-Luxembourg
+| Luxembourg
 ---
-![Flag of Madagascar](flags/mg.png)
-
-What is the capital of Madagascar?
+| ![Flag of Madagascar](flags/mg.png)
+| 
+| What is the capital of Madagascar?
 |---
-Antananarivo
+| Antananarivo
 ---
-![Flag of Malawi](flags/mw.png)
-
-What is the capital of Malawi?
+| ![Flag of Malawi](flags/mw.png)
+| 
+| What is the capital of Malawi?
 |---
-Lilongwe
+| Lilongwe
 ---
-![Flag of Malaysia](flags/my.png)
-
-What is the capital of Malaysia?
+| ![Flag of Malaysia](flags/my.png)
+| 
+| What is the capital of Malaysia?
 |---
-Kuala Lumpur
+| Kuala Lumpur
 ---
-![Flag of Maldives](flags/mv.png)
-
-What is the capital of Maldives?
+| ![Flag of Maldives](flags/mv.png)
+| 
+| What is the capital of Maldives?
 |---
-Malé
+| Malé
 ---
-![Flag of Mali](flags/ml.png)
-
-What is the capital of Mali?
+| ![Flag of Mali](flags/ml.png)
+| 
+| What is the capital of Mali?
 |---
-Bamako
+| Bamako
 ---
-![Flag of Malta](flags/mt.png)
-
-What is the capital of Malta?
+| ![Flag of Malta](flags/mt.png)
+| 
+| What is the capital of Malta?
 |---
-Valletta
+| Valletta
 ---
-![Flag of Marshall Islands](flags/mh.png)
-
-What is the capital of Marshall Islands?
+| ![Flag of Marshall Islands](flags/mh.png)
+| 
+| What is the capital of Marshall Islands?
 |---
-Majuro
+| Majuro
 ---
-![Flag of Mauritania](flags/mr.png)
-
-What is the capital of Mauritania?
+| ![Flag of Mauritania](flags/mr.png)
+| 
+| What is the capital of Mauritania?
 |---
-Nouakchott
+| Nouakchott
 ---
-![Flag of Mauritius](flags/mu.png)
-
-What is the capital of Mauritius?
+| ![Flag of Mauritius](flags/mu.png)
+| 
+| What is the capital of Mauritius?
 |---
-Port Louis
+| Port Louis
 ---
-![Flag of Mexico](flags/mx.png)
-
-What is the capital of Mexico?
+| ![Flag of Mexico](flags/mx.png)
+| 
+| What is the capital of Mexico?
 |---
-Mexico City
+| Mexico City
 ---
-![Flag of Moldova](flags/md.png)
-
-What is the capital of Moldova?
+| ![Flag of Moldova](flags/md.png)
+| 
+| What is the capital of Moldova?
 |---
-Chișinău
+| Chișinău
 ---
-![Flag of Monaco](flags/mc.png)
-
-What is the capital of Monaco?
+| ![Flag of Monaco](flags/mc.png)
+| 
+| What is the capital of Monaco?
 |---
-Monaco
+| Monaco
 ---
-![Flag of Mongolia](flags/mn.png)
-
-What is the capital of Mongolia?
+| ![Flag of Mongolia](flags/mn.png)
+| 
+| What is the capital of Mongolia?
 |---
-Ulaanbaatar
+| Ulaanbaatar
 ---
-![Flag of Montenegro](flags/me.png)
-
-What is the capital of Montenegro?
+| ![Flag of Montenegro](flags/me.png)
+| 
+| What is the capital of Montenegro?
 |---
-Podgorica
+| Podgorica
 ---
-![Flag of Morocco](flags/ma.png)
-
-What is the capital of Morocco?
+| ![Flag of Morocco](flags/ma.png)
+| 
+| What is the capital of Morocco?
 |---
-Rabat
+| Rabat
 ---
-![Flag of Mozambique](flags/mz.png)
-
-What is the capital of Mozambique?
+| ![Flag of Mozambique](flags/mz.png)
+| 
+| What is the capital of Mozambique?
 |---
-Maputo
+| Maputo
 ---
-![Flag of Myanmar](flags/mm.png)
-
-What is the capital of Myanmar?
+| ![Flag of Myanmar](flags/mm.png)
+| 
+| What is the capital of Myanmar?
 |---
-Naypyidaw
+| Naypyidaw
 ---
-![Flag of Namibia](flags/na.png)
-
-What is the capital of Namibia?
+| ![Flag of Namibia](flags/na.png)
+| 
+| What is the capital of Namibia?
 |---
-Windhoek
+| Windhoek
 ---
-![Flag of Nauru](flags/nr.png)
-
-What is the capital of Nauru?
+| ![Flag of Nauru](flags/nr.png)
+| 
+| What is the capital of Nauru?
 |---
-Yaren District (de facto; Nauru has no official capital)
+| Yaren District (de facto; Nauru has no official capital)
 ---
-![Flag of Nepal](flags/np.png)
-
-What is the capital of Nepal?
+| ![Flag of Nepal](flags/np.png)
+| 
+| What is the capital of Nepal?
 |---
-Kathmandu
+| Kathmandu
 ---
-![Flag of Netherlands](flags/nl.png)
-
-What is the capital of Netherlands?
+| ![Flag of Netherlands](flags/nl.png)
+| 
+| What is the capital of Netherlands?
 |---
-Amsterdam (capital); The Hague is the seat of government
+| Amsterdam (capital); The Hague is the seat of government
 ---
-![Flag of New Zealand](flags/nz.png)
-
-What is the capital of New Zealand?
+| ![Flag of New Zealand](flags/nz.png)
+| 
+| What is the capital of New Zealand?
 |---
-Wellington
+| Wellington
 ---
-![Flag of Nicaragua](flags/ni.png)
-
-What is the capital of Nicaragua?
+| ![Flag of Nicaragua](flags/ni.png)
+| 
+| What is the capital of Nicaragua?
 |---
-Managua
+| Managua
 ---
-![Flag of Niger](flags/ne.png)
-
-What is the capital of Niger?
+| ![Flag of Niger](flags/ne.png)
+| 
+| What is the capital of Niger?
 |---
-Niamey
+| Niamey
 ---
-![Flag of Nigeria](flags/ng.png)
-
-What is the capital of Nigeria?
+| ![Flag of Nigeria](flags/ng.png)
+| 
+| What is the capital of Nigeria?
 |---
-Abuja
+| Abuja
 ---
-![Flag of North Korea](flags/kp.png)
-
-What is the capital of North Korea?
+| ![Flag of North Korea](flags/kp.png)
+| 
+| What is the capital of North Korea?
 |---
-Pyongyang
+| Pyongyang
 ---
-![Flag of North Macedonia](flags/mk.png)
-
-What is the capital of North Macedonia?
+| ![Flag of North Macedonia](flags/mk.png)
+| 
+| What is the capital of North Macedonia?
 |---
-Skopje
+| Skopje
 ---
-![Flag of Norway](flags/no.png)
-
-What is the capital of Norway?
+| ![Flag of Norway](flags/no.png)
+| 
+| What is the capital of Norway?
 |---
-Oslo
+| Oslo
 ---
-![Flag of Oman](flags/om.png)
-
-What is the capital of Oman?
+| ![Flag of Oman](flags/om.png)
+| 
+| What is the capital of Oman?
 |---
-Muscat
+| Muscat
 ---
-![Flag of Pakistan](flags/pk.png)
-
-What is the capital of Pakistan?
+| ![Flag of Pakistan](flags/pk.png)
+| 
+| What is the capital of Pakistan?
 |---
-Islamabad
+| Islamabad
 ---
-![Flag of Palau](flags/pw.png)
-
-What is the capital of Palau?
+| ![Flag of Palau](flags/pw.png)
+| 
+| What is the capital of Palau?
 |---
-Ngerulmud
+| Ngerulmud
 ---
-![Flag of Panama](flags/pa.png)
-
-What is the capital of Panama?
+| ![Flag of Panama](flags/pa.png)
+| 
+| What is the capital of Panama?
 |---
-Panama City
+| Panama City
 ---
-![Flag of Papua New Guinea](flags/pg.png)
-
-What is the capital of Papua New Guinea?
+| ![Flag of Papua New Guinea](flags/pg.png)
+| 
+| What is the capital of Papua New Guinea?
 |---
-Port Moresby
+| Port Moresby
 ---
-![Flag of Paraguay](flags/py.png)
-
-What is the capital of Paraguay?
+| ![Flag of Paraguay](flags/py.png)
+| 
+| What is the capital of Paraguay?
 |---
-Asunción
+| Asunción
 ---
-![Flag of Peru](flags/pe.png)
-
-What is the capital of Peru?
+| ![Flag of Peru](flags/pe.png)
+| 
+| What is the capital of Peru?
 |---
-Lima
+| Lima
 ---
-![Flag of Philippines](flags/ph.png)
-
-What is the capital of Philippines?
+| ![Flag of Philippines](flags/ph.png)
+| 
+| What is the capital of Philippines?
 |---
-Manila
+| Manila
 ---
-![Flag of Poland](flags/pl.png)
-
-What is the capital of Poland?
+| ![Flag of Poland](flags/pl.png)
+| 
+| What is the capital of Poland?
 |---
-Warsaw
+| Warsaw
 ---
-![Flag of Portugal](flags/pt.png)
-
-What is the capital of Portugal?
+| ![Flag of Portugal](flags/pt.png)
+| 
+| What is the capital of Portugal?
 |---
-Lisbon
+| Lisbon
 ---
-![Flag of Qatar](flags/qa.png)
-
-What is the capital of Qatar?
+| ![Flag of Qatar](flags/qa.png)
+| 
+| What is the capital of Qatar?
 |---
-Doha
+| Doha
 ---
-![Flag of Republic of the Congo](flags/cg.png)
-
-What is the capital of Republic of the Congo?
+| ![Flag of Republic of the Congo](flags/cg.png)
+| 
+| What is the capital of Republic of the Congo?
 |---
-Brazzaville
+| Brazzaville
 ---
-![Flag of Romania](flags/ro.png)
-
-What is the capital of Romania?
+| ![Flag of Romania](flags/ro.png)
+| 
+| What is the capital of Romania?
 |---
-Bucharest
+| Bucharest
 ---
-![Flag of Russia](flags/ru.png)
-
-What is the capital of Russia?
+| ![Flag of Russia](flags/ru.png)
+| 
+| What is the capital of Russia?
 |---
-Moscow
+| Moscow
 ---
-![Flag of Rwanda](flags/rw.png)
-
-What is the capital of Rwanda?
+| ![Flag of Rwanda](flags/rw.png)
+| 
+| What is the capital of Rwanda?
 |---
-Kigali
+| Kigali
 ---
-![Flag of Saint Kitts and Nevis](flags/kn.png)
-
-What is the capital of Saint Kitts and Nevis?
+| ![Flag of Saint Kitts and Nevis](flags/kn.png)
+| 
+| What is the capital of Saint Kitts and Nevis?
 |---
-Basseterre
+| Basseterre
 ---
-![Flag of Saint Lucia](flags/lc.png)
-
-What is the capital of Saint Lucia?
+| ![Flag of Saint Lucia](flags/lc.png)
+| 
+| What is the capital of Saint Lucia?
 |---
-Castries
+| Castries
 ---
-![Flag of Saint Vincent and the Grenadines](flags/vc.png)
-
-What is the capital of Saint Vincent and the Grenadines?
+| ![Flag of Saint Vincent and the Grenadines](flags/vc.png)
+| 
+| What is the capital of Saint Vincent and the Grenadines?
 |---
-Kingstown
+| Kingstown
 ---
-![Flag of Samoa](flags/ws.png)
-
-What is the capital of Samoa?
+| ![Flag of Samoa](flags/ws.png)
+| 
+| What is the capital of Samoa?
 |---
-Apia
+| Apia
 ---
-![Flag of San Marino](flags/sm.png)
-
-What is the capital of San Marino?
+| ![Flag of San Marino](flags/sm.png)
+| 
+| What is the capital of San Marino?
 |---
-San Marino
+| San Marino
 ---
-![Flag of São Tomé and Príncipe](flags/st.png)
-
-What is the capital of São Tomé and Príncipe?
+| ![Flag of São Tomé and Príncipe](flags/st.png)
+| 
+| What is the capital of São Tomé and Príncipe?
 |---
-São Tomé
+| São Tomé
 ---
-![Flag of Saudi Arabia](flags/sa.png)
-
-What is the capital of Saudi Arabia?
+| ![Flag of Saudi Arabia](flags/sa.png)
+| 
+| What is the capital of Saudi Arabia?
 |---
-Riyadh
+| Riyadh
 ---
-![Flag of Senegal](flags/sn.png)
-
-What is the capital of Senegal?
+| ![Flag of Senegal](flags/sn.png)
+| 
+| What is the capital of Senegal?
 |---
-Dakar
+| Dakar
 ---
-![Flag of Serbia](flags/rs.png)
-
-What is the capital of Serbia?
+| ![Flag of Serbia](flags/rs.png)
+| 
+| What is the capital of Serbia?
 |---
-Belgrade
+| Belgrade
 ---
-![Flag of Seychelles](flags/sc.png)
-
-What is the capital of Seychelles?
+| ![Flag of Seychelles](flags/sc.png)
+| 
+| What is the capital of Seychelles?
 |---
-Victoria
+| Victoria
 ---
-![Flag of Sierra Leone](flags/sl.png)
-
-What is the capital of Sierra Leone?
+| ![Flag of Sierra Leone](flags/sl.png)
+| 
+| What is the capital of Sierra Leone?
 |---
-Freetown
+| Freetown
 ---
-![Flag of Singapore](flags/sg.png)
-
-What is the capital of Singapore?
+| ![Flag of Singapore](flags/sg.png)
+| 
+| What is the capital of Singapore?
 |---
-Singapore
+| Singapore
 ---
-![Flag of Slovakia](flags/sk.png)
-
-What is the capital of Slovakia?
+| ![Flag of Slovakia](flags/sk.png)
+| 
+| What is the capital of Slovakia?
 |---
-Bratislava
+| Bratislava
 ---
-![Flag of Slovenia](flags/si.png)
-
-What is the capital of Slovenia?
+| ![Flag of Slovenia](flags/si.png)
+| 
+| What is the capital of Slovenia?
 |---
-Ljubljana
+| Ljubljana
 ---
-![Flag of Solomon Islands](flags/sb.png)
-
-What is the capital of Solomon Islands?
+| ![Flag of Solomon Islands](flags/sb.png)
+| 
+| What is the capital of Solomon Islands?
 |---
-Honiara
+| Honiara
 ---
-![Flag of Somalia](flags/so.png)
-
-What is the capital of Somalia?
+| ![Flag of Somalia](flags/so.png)
+| 
+| What is the capital of Somalia?
 |---
-Mogadishu
+| Mogadishu
 ---
-![Flag of South Africa](flags/za.png)
-
-What is the capital of South Africa?
+| ![Flag of South Africa](flags/za.png)
+| 
+| What is the capital of South Africa?
 |---
-Pretoria (executive); Cape Town (legislative); Bloemfontein (judicial)
+| Pretoria (executive); Cape Town (legislative); Bloemfontein (judicial)
 ---
-![Flag of South Korea](flags/kr.png)
-
-What is the capital of South Korea?
+| ![Flag of South Korea](flags/kr.png)
+| 
+| What is the capital of South Korea?
 |---
-Seoul
+| Seoul
 ---
-![Flag of South Sudan](flags/ss.png)
-
-What is the capital of South Sudan?
+| ![Flag of South Sudan](flags/ss.png)
+| 
+| What is the capital of South Sudan?
 |---
-Juba
+| Juba
 ---
-![Flag of Spain](flags/es.png)
-
-What is the capital of Spain?
+| ![Flag of Spain](flags/es.png)
+| 
+| What is the capital of Spain?
 |---
-Madrid
+| Madrid
 ---
-![Flag of Sri Lanka](flags/lk.png)
-
-What is the capital of Sri Lanka?
+| ![Flag of Sri Lanka](flags/lk.png)
+| 
+| What is the capital of Sri Lanka?
 |---
-Sri Jayawardenepura Kotte
+| Sri Jayawardenepura Kotte
 ---
-![Flag of State of Palestine](flags/ps.png)
-
-What is the capital of State of Palestine?
+| ![Flag of State of Palestine](flags/ps.png)
+| 
+| What is the capital of State of Palestine?
 |---
-East Jerusalem (claimed capital); Ramallah is the administrative center
+| East Jerusalem (claimed capital); Ramallah is the administrative center
 ---
-![Flag of Sudan](flags/sd.png)
-
-What is the capital of Sudan?
+| ![Flag of Sudan](flags/sd.png)
+| 
+| What is the capital of Sudan?
 |---
-Khartoum
+| Khartoum
 ---
-![Flag of Suriname](flags/sr.png)
-
-What is the capital of Suriname?
+| ![Flag of Suriname](flags/sr.png)
+| 
+| What is the capital of Suriname?
 |---
-Paramaribo
+| Paramaribo
 ---
-![Flag of Sweden](flags/se.png)
-
-What is the capital of Sweden?
+| ![Flag of Sweden](flags/se.png)
+| 
+| What is the capital of Sweden?
 |---
-Stockholm
+| Stockholm
 ---
-![Flag of Switzerland](flags/ch.png)
-
-What is the capital of Switzerland?
+| ![Flag of Switzerland](flags/ch.png)
+| 
+| What is the capital of Switzerland?
 |---
-Bern
+| Bern
 ---
-![Flag of Syria](flags/sy.png)
-
-What is the capital of Syria?
+| ![Flag of Syria](flags/sy.png)
+| 
+| What is the capital of Syria?
 |---
-Damascus
+| Damascus
 ---
-![Flag of Tajikistan](flags/tj.png)
-
-What is the capital of Tajikistan?
+| ![Flag of Tajikistan](flags/tj.png)
+| 
+| What is the capital of Tajikistan?
 |---
-Dushanbe
+| Dushanbe
 ---
-![Flag of Tanzania](flags/tz.png)
-
-What is the capital of Tanzania?
+| ![Flag of Tanzania](flags/tz.png)
+| 
+| What is the capital of Tanzania?
 |---
-Dodoma
+| Dodoma
 ---
-![Flag of Thailand](flags/th.png)
-
-What is the capital of Thailand?
+| ![Flag of Thailand](flags/th.png)
+| 
+| What is the capital of Thailand?
 |---
-Bangkok
+| Bangkok
 ---
-![Flag of The Gambia](flags/gm.png)
-
-What is the capital of The Gambia?
+| ![Flag of The Gambia](flags/gm.png)
+| 
+| What is the capital of The Gambia?
 |---
-Banjul
+| Banjul
 ---
-![Flag of Timor-Leste](flags/tl.png)
-
-What is the capital of Timor-Leste?
+| ![Flag of Timor-Leste](flags/tl.png)
+| 
+| What is the capital of Timor-Leste?
 |---
-Dili
+| Dili
 ---
-![Flag of Togo](flags/tg.png)
-
-What is the capital of Togo?
+| ![Flag of Togo](flags/tg.png)
+| 
+| What is the capital of Togo?
 |---
-Lomé
+| Lomé
 ---
-![Flag of Tonga](flags/to.png)
-
-What is the capital of Tonga?
+| ![Flag of Tonga](flags/to.png)
+| 
+| What is the capital of Tonga?
 |---
-Nukuʻalofa
+| Nukuʻalofa
 ---
-![Flag of Trinidad and Tobago](flags/tt.png)
-
-What is the capital of Trinidad and Tobago?
+| ![Flag of Trinidad and Tobago](flags/tt.png)
+| 
+| What is the capital of Trinidad and Tobago?
 |---
-Port of Spain
+| Port of Spain
 ---
-![Flag of Tunisia](flags/tn.png)
-
-What is the capital of Tunisia?
+| ![Flag of Tunisia](flags/tn.png)
+| 
+| What is the capital of Tunisia?
 |---
-Tunis
+| Tunis
 ---
-![Flag of Türkiye](flags/tr.png)
-
-What is the capital of Türkiye?
+| ![Flag of Türkiye](flags/tr.png)
+| 
+| What is the capital of Türkiye?
 |---
-Ankara
+| Ankara
 ---
-![Flag of Turkmenistan](flags/tm.png)
-
-What is the capital of Turkmenistan?
+| ![Flag of Turkmenistan](flags/tm.png)
+| 
+| What is the capital of Turkmenistan?
 |---
-Ashgabat
+| Ashgabat
 ---
-![Flag of Tuvalu](flags/tv.png)
-
-What is the capital of Tuvalu?
+| ![Flag of Tuvalu](flags/tv.png)
+| 
+| What is the capital of Tuvalu?
 |---
-Funafuti
+| Funafuti
 ---
-![Flag of Uganda](flags/ug.png)
-
-What is the capital of Uganda?
+| ![Flag of Uganda](flags/ug.png)
+| 
+| What is the capital of Uganda?
 |---
-Kampala
+| Kampala
 ---
-![Flag of Ukraine](flags/ua.png)
-
-What is the capital of Ukraine?
+| ![Flag of Ukraine](flags/ua.png)
+| 
+| What is the capital of Ukraine?
 |---
-Kyiv
+| Kyiv
 ---
-![Flag of United Arab Emirates](flags/ae.png)
-
-What is the capital of United Arab Emirates?
+| ![Flag of United Arab Emirates](flags/ae.png)
+| 
+| What is the capital of United Arab Emirates?
 |---
-Abu Dhabi
+| Abu Dhabi
 ---
-![Flag of United Kingdom](flags/gb.png)
-
-What is the capital of United Kingdom?
+| ![Flag of United Kingdom](flags/gb.png)
+| 
+| What is the capital of United Kingdom?
 |---
-London
+| London
 ---
-![Flag of United States](flags/us.png)
-
-What is the capital of United States?
+| ![Flag of United States](flags/us.png)
+| 
+| What is the capital of United States?
 |---
-Washington, D.C.
+| Washington, D.C.
 ---
-![Flag of Uruguay](flags/uy.png)
-
-What is the capital of Uruguay?
+| ![Flag of Uruguay](flags/uy.png)
+| 
+| What is the capital of Uruguay?
 |---
-Montevideo
+| Montevideo
 ---
-![Flag of Uzbekistan](flags/uz.png)
-
-What is the capital of Uzbekistan?
+| ![Flag of Uzbekistan](flags/uz.png)
+| 
+| What is the capital of Uzbekistan?
 |---
-Tashkent
+| Tashkent
 ---
-![Flag of Vanuatu](flags/vu.png)
-
-What is the capital of Vanuatu?
+| ![Flag of Vanuatu](flags/vu.png)
+| 
+| What is the capital of Vanuatu?
 |---
-Port Vila
+| Port Vila
 ---
-![Flag of Venezuela](flags/ve.png)
-
-What is the capital of Venezuela?
+| ![Flag of Venezuela](flags/ve.png)
+| 
+| What is the capital of Venezuela?
 |---
-Caracas
+| Caracas
 ---
-![Flag of Vietnam](flags/vn.png)
-
-What is the capital of Vietnam?
+| ![Flag of Vietnam](flags/vn.png)
+| 
+| What is the capital of Vietnam?
 |---
-Hanoi
+| Hanoi
 ---
-![Flag of Yemen](flags/ye.png)
-
-What is the capital of Yemen?
+| ![Flag of Yemen](flags/ye.png)
+| 
+| What is the capital of Yemen?
 |---
-Sana’a (constitutional capital); Aden has served as a temporary government seat
+| Sana’a (constitutional capital); Aden has served as a temporary government seat
 ---
-![Flag of Zambia](flags/zm.png)
-
-What is the capital of Zambia?
+| ![Flag of Zambia](flags/zm.png)
+| 
+| What is the capital of Zambia?
 |---
-Lusaka
+| Lusaka
 ---
-![Flag of Zimbabwe](flags/zw.png)
-
-What is the capital of Zimbabwe?
+| ![Flag of Zimbabwe](flags/zw.png)
+| 
+| What is the capital of Zimbabwe?
 |---
-Harare
+| Harare
 ---
