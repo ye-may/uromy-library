@@ -1,3 +1,4 @@
+<!-- Uromy Markdown cards: --- starts/ends cards; |--- separates front and back; card content lines start with | . -->
 ---
 | What is the 50/30/20 budgeting rule?
 |---

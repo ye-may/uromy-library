@@ -1,3 +1,4 @@
+<!-- Uromy Markdown cards: --- starts/ends cards; |--- separates front and back; card content lines start with | . -->
 ---
 | ![Flag of Afghanistan](flags/af.png)
 | 
