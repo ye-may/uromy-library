@@ -1,0 +1,2040 @@
+[
+  {
+    "name": "Personal Finance Basics",
+    "description": "Budgeting, saving, credit, and investing fundamentals that build financial security",
+    "cards": [
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the 50/30/20 budgeting rule?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A budgeting guideline: spend 50% of after-tax income on needs, 30% on wants, and aim to save or invest 20% - it is a hopeful starting point rather than a universal rule"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is an emergency fund?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A cash reserve (typically 3-6 months of expenses) set aside for unexpected costs"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the difference between needs and wants in a budget?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Needs are essentials like housing, food, and utilities; wants are optional conveniences and treats"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What does APR stand for and what does it measure?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Annual Percentage Rate - the yearly cost of borrowing, including interest and fees"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "How does compound interest work?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Interest is earned on both the original amount and previously accumulated interest, so savings grow faster over time"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the rule of 72?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A quick way to estimate how long an investment takes to double: divide 72 by the annual rate of return"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a credit score?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A number lenders use to gauge how likely you are to repay borrowed money, based on your credit history"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What are the main factors in a credit score?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Payment history, amounts owed, length of credit history, new credit, and credit mix"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is credit utilization?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Your balances divided by your credit limits - keeping it under 30% generally helps your score"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a common way to build credit from scratch?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Use a secured credit card or become an authorized user, and always pay on time"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the difference between a debit card and a credit card?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A debit card spends money you already have; a credit card borrows money you must pay back later"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the difference between the statement balance and current balance?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "The statement balance is what was owed at the last billing cycle's end; paying it in full avoids interest"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What happens if you only ever make the minimum payment?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "You pay much more in interest and the debt takes far longer to clear"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the debt snowball method?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Pay off the smallest debts first to build momentum, then roll those payments into larger debts"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the debt avalanche method?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Pay off the highest-interest debts first to save the most money on interest"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the difference between productive debt and high-cost debt?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Productive debt helps build long-term value (like education or a home); high-cost debt often funds things that lose value quickly and carries steep interest"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a debt-to-income ratio?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Your monthly debt payments divided by gross monthly income - lenders use it to judge affordability"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What does gross income mean?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Your total income before taxes and any deductions"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What does net income (take-home pay) mean?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "The amount you actually receive after taxes, withholdings, and benefits are deducted"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a tax deduction?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "An amount that lowers the income you are taxed on, such as retirement contributions"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a tax credit?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "An amount that directly reduces the tax you owe, dollar for dollar"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the difference between employer-sponsored and individual retirement accounts?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Both are retirement savings accounts; employer-sponsored plans are set up through work and often include matching, while individual accounts are opened on your own"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is an index fund?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A fund that tracks a broad market index and spreads money across many companies"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is diversification in investing?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Spreading money across different assets so a single loss has less impact"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the general relationship between risk and return?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Higher potential returns usually come with higher risk"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is dollar-cost averaging?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Investing a fixed amount at regular intervals, buying more shares when prices are low and fewer when they are high"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is inflation?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "The general rise in prices over time, which reduces the purchasing power of money"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the difference between stocks and bonds?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Stocks are shares of ownership in a company; bonds are loans you make to a company or government in exchange for interest"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a checking account best for?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Everyday spending and bills - money is easy to access but usually earns little or no interest"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a savings account best for?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Money set aside for goals or emergencies, where it can earn interest"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is APY?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Annual Percentage Yield - the effective annual yield on savings, including the effect of compound interest"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is deposit insurance?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A government-backed guarantee protecting bank deposits, typically up to a set limit per depositor per bank"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is an overdraft?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "When a withdrawal pushes your account below zero and the bank covers it - usually for a fee"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the best way to compare financial products?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Compare annual costs and returns (APR, APY, and fees) rather than just the monthly payment"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is financial identity theft?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "When someone uses your personal or financial details to open accounts or make purchases in your name"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "Health & Wellness Basics",
+    "description": "Nutrition, sleep, exercise, and everyday first aid - science-backed basics for daily health",
+    "cards": [
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What are the three main macronutrients?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Carbohydrates, proteins, and fats"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why is protein important?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "It builds and repairs tissue - muscles, skin, hair, and enzymes"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is fiber good for?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Digestion, gut health, and steadier blood sugar - it is found in whole plant foods"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Which fats support health?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Unsaturated fats like those in olive oil, nuts, and fish; excess saturated and trans fats are linked to disease"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "How much water do most adults need each day?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "About 2-3 liters total from drinks and food; needs vary with activity, climate, and body size"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What are common signs of dehydration?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Dark urine, dry mouth, fatigue, or headaches - these can appear while thirst is still a mild or unreliable signal"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What health problems is excess added sugar linked to?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Weight gain, tooth decay, and a higher risk of chronic disease"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is an empty-calorie food?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Food that supplies calories but few nutrients, like sugary drinks and most candy"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the body's preferred main energy source?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Carbohydrates, which it breaks down into glucose"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a calorie?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A unit of energy stored in food and used by the body"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why do we sleep?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Sleep lets the brain consolidate memory and clear waste while the body repairs itself"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "How much sleep do most adults need each night?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "About 7-9 hours"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a sleep cycle?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "The roughly 90-minute pattern of light, deep, and REM sleep that repeats through the night"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What does REM stand for?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Rapid Eye Movement - the sleep stage where most dreaming happens"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why does caffeine disrupt sleep?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "It blocks adenosine, the chemical that makes you sleepy, and can linger in your system for hours"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a good pre-sleep routine?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Keep a consistent schedule, dim bright screens, and avoid caffeine and heavy meals late in the evening"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "How much physical activity do health guidelines recommend weekly?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "About 150 minutes of moderate activity plus strength training twice a week"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the difference between cardio and strength exercise?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Cardio builds heart and lung endurance; strength training builds muscle and bone"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why are rest days important?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Muscles repair and grow during rest, and recovery prevents injury and burnout"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a cool-down?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Low-intensity movement after exercise that gradually brings the heart rate back down"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What does RICE stand for in first aid?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Rest, Ice, Compression, Elevation - a common first-aid guide for minor sprains and strains, though best practice varies by injury and guidance changes over time"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What should you do if an adult or child is choking and cannot speak?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Call emergency services or have someone call. For a conscious choking adult or child, alternate 5 back blows with 5 abdominal thrusts until the object clears or the person becomes unresponsive"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "How should you treat a minor burn?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Cool the burn under cool running water for about 20 minutes. Do not use ice, then cover it loosely with a clean non-stick dressing"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What should you do for a badly bleeding cut?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Apply firm, steady pressure with a clean cloth, keep it up if possible, and seek medical care"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What does CPR stand for?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Cardiopulmonary resuscitation - chest compressions and rescue breaths that keep blood flowing during cardiac arrest"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "When should you call emergency services?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "When breathing stops, there is chest pain, severe bleeding, or a head injury - better to call early than to wait"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why is handwashing so important?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Hands spread most germs; washing with soap and water removes them and prevents illness"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "How do colds and flu usually spread?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Mostly through infectious respiratory particles in the air, especially indoors - plus droplets and contaminated surfaces from coughing, sneezing, and touching your face"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is sunscreen's main job?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "To filter UV radiation, preventing sunburn and reducing skin-cancer risk"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the difference between a cold and the flu?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "The flu comes on fast with fever and body aches; a cold develops slowly and mostly affects the nose and throat"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why do vaccines matter beyond protecting you personally?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Widespread vaccination also protects vulnerable people in the community who cannot be vaccinated"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "How does chronic stress affect health?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Ongoing stress raises the risk of heart problems, poor sleep, and weakened immunity"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a simple exercise for reducing stress?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Slow, deep breathing - a few minutes can calm the nervous system"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why is posture worth minding?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Good posture reduces strain on muscles and joints and helps prevent aches during desk work"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the most reliable way to track weight change?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Look at the trend over weeks, weighed at the same time of day, rather than single daily readings"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "Online Safety & Privacy",
+    "description": "Passwords, phishing, scams, and data habits - how to stay safe online",
+    "cards": [
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What makes a strong password?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Long - ideally at least 15 characters - and unique; use a password manager or a memorable passphrase"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why should you never reuse passwords?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "One leaked password lets attackers into every other account that shares it"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a password manager?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A tool that stores a unique password for each site behind a single master password"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is multi-factor authentication (MFA)?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A second check beyond your password, like a code or biometric, that blocks most account takeovers"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is phishing?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Fake messages designed to trick you into revealing passwords, money, or personal data"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Name two common phishing red flags."
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A false sense of urgency and a link or attachment you did not expect"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What should you do with a suspicious link?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Do not click it - hover to inspect the real destination, or type the site's address yourself"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "How can you verify who an email is really from?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Check the actual email address in the header, not just the display name"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is smishing?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Phishing delivered by SMS text message"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What are warning signs of a fake shopping site?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Deep discounts, no contact details, payment only by wire or gift cards, and a recently registered domain"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is an advance-fee scam?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "You are promised a big windfall but must first pay a 'fee' or 'tax' - legitimate deals never work that way"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the tech-support scam?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Fake 'tech support' claims your device is infected and pressures you into remote access or payment"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a romance scam?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A fake online relationship used to build trust and then extract money"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is social engineering?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Manipulating people into revealing confidential information rather than hacking systems directly"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "How should you handle a suspicious unexpected email?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Do not reply, do not click, do not open attachments - report it and contact the real organization directly"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What should you check before entering payment details on a site?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "That the address is correct and the site uses HTTPS"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What does HTTPS provide?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "HTTPS encrypts data between your browser and the website, but it does not prove that the website itself is legitimate"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What does a VPN do, and what does it not do?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "It tunnels and encrypts your traffic to a server, which helps on public Wi-Fi, but it does not make you anonymous"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why is public Wi-Fi risky?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Public Wi-Fi can expose you to fake networks or unencrypted connections - verify the network name, use HTTPS, and avoid ignoring certificate warnings"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a man-in-the-middle attack?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "An attacker secretly intercepts communication between you and the site or person you are talking to"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What do tracking cookies do?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "They follow you across sites so advertisers can profile your browsing"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Does incognito or private mode make you anonymous?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "No - it only stops local history, not your internet provider, websites, or the services you are logged into"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why should you review app permissions?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Apps only need what they actually use - a flashlight app asking for contacts is a red flag"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the principle of least privilege?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Give every account and app only the access it truly needs and no more"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is identity theft?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Someone using your personal information to open accounts or commit fraud in your name"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a data breach?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "When a service's stored data - emails, passwords, payment details - is exposed to attackers"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What should you do right after a data breach affects you?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Change that password (especially if reused elsewhere) and turn on multi-factor authentication"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why should you keep software updated?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Updates fix security vulnerabilities that attackers actively exploit"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a zero-day vulnerability?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "A security flaw that is exploited before the vendor has a patch ready"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the 3-2-1 backup rule?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Keep 3 copies of your data, on 2 different types of media, with 1 copy stored off-site"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is ransomware?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Malware that locks your files and demands payment to release them - offline or protected backups help you recover, while updates, MFA, and phishing awareness help prevent infection"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a keylogger?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Software or hardware that records keystrokes so attackers can harvest passwords"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What should you do with old, unused online accounts?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Close them, or at least remove personal data and saved payment cards"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "Why should you avoid posting obvious security-answer details?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Answers like a mother's maiden name or first pet are common security questions attackers search for"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is the safest way to take payment when selling online?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Use the platform's built-in protected payment system or cash in person, and never accept an overpayment"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is a good privacy default for social media?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "Keep profiles private and assume anything you post may become public permanently"
+            }
+          ]
+        }
+      },
+      {
+        "content": {
+          "schemaVersion": 1,
+          "front": [
+            {
+              "type": "markdown",
+              "content": "What is your digital footprint?"
+            }
+          ],
+          "back": [
+            {
+              "type": "markdown",
+              "content": "The trail of data you leave online - posts, searches, and purchases - that can be pieced together"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "World Capitals",
+    "description": "Practice capitals for the 193 UN member states plus the Holy See and State of Palestine. Each front shows the country flag. Data: Wikidata structured data (CC0); flags: flag-icons 7.3.2 (MIT). Some answers note multiple or disputed capitals.",
+    "cards": [
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Afghanistan](/library/flags/af.svg)\n\nWhat is the capital of Afghanistan?"}],"back":[{"type":"markdown","content":"Kabul"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Albania](/library/flags/al.svg)\n\nWhat is the capital of Albania?"}],"back":[{"type":"markdown","content":"Tirana"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Algeria](/library/flags/dz.svg)\n\nWhat is the capital of Algeria?"}],"back":[{"type":"markdown","content":"Algiers"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Andorra](/library/flags/ad.svg)\n\nWhat is the capital of Andorra?"}],"back":[{"type":"markdown","content":"Andorra la Vella"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Angola](/library/flags/ao.svg)\n\nWhat is the capital of Angola?"}],"back":[{"type":"markdown","content":"Luanda"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Antigua and Barbuda](/library/flags/ag.svg)\n\nWhat is the capital of Antigua and Barbuda?"}],"back":[{"type":"markdown","content":"St. John's"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Argentina](/library/flags/ar.svg)\n\nWhat is the capital of Argentina?"}],"back":[{"type":"markdown","content":"Buenos Aires"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Armenia](/library/flags/am.svg)\n\nWhat is the capital of Armenia?"}],"back":[{"type":"markdown","content":"Yerevan"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Australia](/library/flags/au.svg)\n\nWhat is the capital of Australia?"}],"back":[{"type":"markdown","content":"Canberra"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Austria](/library/flags/at.svg)\n\nWhat is the capital of Austria?"}],"back":[{"type":"markdown","content":"Vienna"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Azerbaijan](/library/flags/az.svg)\n\nWhat is the capital of Azerbaijan?"}],"back":[{"type":"markdown","content":"Baku"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Bahamas](/library/flags/bs.svg)\n\nWhat is the capital of Bahamas?"}],"back":[{"type":"markdown","content":"Nassau"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Bahrain](/library/flags/bh.svg)\n\nWhat is the capital of Bahrain?"}],"back":[{"type":"markdown","content":"Manama"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Bangladesh](/library/flags/bd.svg)\n\nWhat is the capital of Bangladesh?"}],"back":[{"type":"markdown","content":"Dhaka"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Barbados](/library/flags/bb.svg)\n\nWhat is the capital of Barbados?"}],"back":[{"type":"markdown","content":"Bridgetown"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Belarus](/library/flags/by.svg)\n\nWhat is the capital of Belarus?"}],"back":[{"type":"markdown","content":"Minsk"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Belgium](/library/flags/be.svg)\n\nWhat is the capital of Belgium?"}],"back":[{"type":"markdown","content":"Brussels"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Belize](/library/flags/bz.svg)\n\nWhat is the capital of Belize?"}],"back":[{"type":"markdown","content":"Belmopan"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Benin](/library/flags/bj.svg)\n\nWhat is the capital of Benin?"}],"back":[{"type":"markdown","content":"Porto-Novo (official capital); Cotonou is the seat of government"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Bhutan](/library/flags/bt.svg)\n\nWhat is the capital of Bhutan?"}],"back":[{"type":"markdown","content":"Thimphu"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Bolivia](/library/flags/bo.svg)\n\nWhat is the capital of Bolivia?"}],"back":[{"type":"markdown","content":"Sucre (constitutional capital); La Paz is the seat of government"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Bosnia and Herzegovina](/library/flags/ba.svg)\n\nWhat is the capital of Bosnia and Herzegovina?"}],"back":[{"type":"markdown","content":"Sarajevo"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Botswana](/library/flags/bw.svg)\n\nWhat is the capital of Botswana?"}],"back":[{"type":"markdown","content":"Gaborone"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Brazil](/library/flags/br.svg)\n\nWhat is the capital of Brazil?"}],"back":[{"type":"markdown","content":"Brasília"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Brunei](/library/flags/bn.svg)\n\nWhat is the capital of Brunei?"}],"back":[{"type":"markdown","content":"Bandar Seri Begawan"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Bulgaria](/library/flags/bg.svg)\n\nWhat is the capital of Bulgaria?"}],"back":[{"type":"markdown","content":"Sofia"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Burkina Faso](/library/flags/bf.svg)\n\nWhat is the capital of Burkina Faso?"}],"back":[{"type":"markdown","content":"Ouagadougou"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Burundi](/library/flags/bi.svg)\n\nWhat is the capital of Burundi?"}],"back":[{"type":"markdown","content":"Gitega"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Cabo Verde](/library/flags/cv.svg)\n\nWhat is the capital of Cabo Verde?"}],"back":[{"type":"markdown","content":"Praia"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Cambodia](/library/flags/kh.svg)\n\nWhat is the capital of Cambodia?"}],"back":[{"type":"markdown","content":"Phnom Penh"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Cameroon](/library/flags/cm.svg)\n\nWhat is the capital of Cameroon?"}],"back":[{"type":"markdown","content":"Yaoundé"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Canada](/library/flags/ca.svg)\n\nWhat is the capital of Canada?"}],"back":[{"type":"markdown","content":"Ottawa"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Central African Republic](/library/flags/cf.svg)\n\nWhat is the capital of Central African Republic?"}],"back":[{"type":"markdown","content":"Bangui"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Chad](/library/flags/td.svg)\n\nWhat is the capital of Chad?"}],"back":[{"type":"markdown","content":"N'Djamena"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Chile](/library/flags/cl.svg)\n\nWhat is the capital of Chile?"}],"back":[{"type":"markdown","content":"Santiago"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of China](/library/flags/cn.svg)\n\nWhat is the capital of China?"}],"back":[{"type":"markdown","content":"Beijing"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Colombia](/library/flags/co.svg)\n\nWhat is the capital of Colombia?"}],"back":[{"type":"markdown","content":"Bogotá"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Comoros](/library/flags/km.svg)\n\nWhat is the capital of Comoros?"}],"back":[{"type":"markdown","content":"Moroni"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Costa Rica](/library/flags/cr.svg)\n\nWhat is the capital of Costa Rica?"}],"back":[{"type":"markdown","content":"San José"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Côte d’Ivoire](/library/flags/ci.svg)\n\nWhat is the capital of Côte d’Ivoire?"}],"back":[{"type":"markdown","content":"Yamoussoukro"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Croatia](/library/flags/hr.svg)\n\nWhat is the capital of Croatia?"}],"back":[{"type":"markdown","content":"Zagreb"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Cuba](/library/flags/cu.svg)\n\nWhat is the capital of Cuba?"}],"back":[{"type":"markdown","content":"Havana"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Cyprus](/library/flags/cy.svg)\n\nWhat is the capital of Cyprus?"}],"back":[{"type":"markdown","content":"Nicosia"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Czechia](/library/flags/cz.svg)\n\nWhat is the capital of Czechia?"}],"back":[{"type":"markdown","content":"Prague"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Democratic Republic of the Congo](/library/flags/cd.svg)\n\nWhat is the capital of Democratic Republic of the Congo?"}],"back":[{"type":"markdown","content":"Kinshasa"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Denmark](/library/flags/dk.svg)\n\nWhat is the capital of Denmark?"}],"back":[{"type":"markdown","content":"Copenhagen"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Djibouti](/library/flags/dj.svg)\n\nWhat is the capital of Djibouti?"}],"back":[{"type":"markdown","content":"Djibouti"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Dominica](/library/flags/dm.svg)\n\nWhat is the capital of Dominica?"}],"back":[{"type":"markdown","content":"Roseau"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Dominican Republic](/library/flags/do.svg)\n\nWhat is the capital of Dominican Republic?"}],"back":[{"type":"markdown","content":"Santo Domingo"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Ecuador](/library/flags/ec.svg)\n\nWhat is the capital of Ecuador?"}],"back":[{"type":"markdown","content":"Quito"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Egypt](/library/flags/eg.svg)\n\nWhat is the capital of Egypt?"}],"back":[{"type":"markdown","content":"Cairo"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of El Salvador](/library/flags/sv.svg)\n\nWhat is the capital of El Salvador?"}],"back":[{"type":"markdown","content":"San Salvador"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Equatorial Guinea](/library/flags/gq.svg)\n\nWhat is the capital of Equatorial Guinea?"}],"back":[{"type":"markdown","content":"Ciudad de la Paz (designated capital in 2026)"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Eritrea](/library/flags/er.svg)\n\nWhat is the capital of Eritrea?"}],"back":[{"type":"markdown","content":"Asmara"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Estonia](/library/flags/ee.svg)\n\nWhat is the capital of Estonia?"}],"back":[{"type":"markdown","content":"Tallinn"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Eswatini](/library/flags/sz.svg)\n\nWhat is the capital of Eswatini?"}],"back":[{"type":"markdown","content":"Mbabane (administrative); Lobamba (legislative and royal)"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Ethiopia](/library/flags/et.svg)\n\nWhat is the capital of Ethiopia?"}],"back":[{"type":"markdown","content":"Addis Ababa"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Federated States of Micronesia](/library/flags/fm.svg)\n\nWhat is the capital of Federated States of Micronesia?"}],"back":[{"type":"markdown","content":"Palikir"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Fiji](/library/flags/fj.svg)\n\nWhat is the capital of Fiji?"}],"back":[{"type":"markdown","content":"Suva"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Finland](/library/flags/fi.svg)\n\nWhat is the capital of Finland?"}],"back":[{"type":"markdown","content":"Helsinki"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of France](/library/flags/fr.svg)\n\nWhat is the capital of France?"}],"back":[{"type":"markdown","content":"Paris"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Gabon](/library/flags/ga.svg)\n\nWhat is the capital of Gabon?"}],"back":[{"type":"markdown","content":"Libreville"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Georgia](/library/flags/ge.svg)\n\nWhat is the capital of Georgia?"}],"back":[{"type":"markdown","content":"Tbilisi"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Germany](/library/flags/de.svg)\n\nWhat is the capital of Germany?"}],"back":[{"type":"markdown","content":"Berlin"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Ghana](/library/flags/gh.svg)\n\nWhat is the capital of Ghana?"}],"back":[{"type":"markdown","content":"Accra"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Greece](/library/flags/gr.svg)\n\nWhat is the capital of Greece?"}],"back":[{"type":"markdown","content":"Athens"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Grenada](/library/flags/gd.svg)\n\nWhat is the capital of Grenada?"}],"back":[{"type":"markdown","content":"St. George's"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Guatemala](/library/flags/gt.svg)\n\nWhat is the capital of Guatemala?"}],"back":[{"type":"markdown","content":"Guatemala City"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Guinea-Bissau](/library/flags/gw.svg)\n\nWhat is the capital of Guinea-Bissau?"}],"back":[{"type":"markdown","content":"Bissau"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Guinea](/library/flags/gn.svg)\n\nWhat is the capital of Guinea?"}],"back":[{"type":"markdown","content":"Conakry"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Guyana](/library/flags/gy.svg)\n\nWhat is the capital of Guyana?"}],"back":[{"type":"markdown","content":"Georgetown"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Haiti](/library/flags/ht.svg)\n\nWhat is the capital of Haiti?"}],"back":[{"type":"markdown","content":"Port-au-Prince"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Vatican City](/library/flags/va.svg)\n\nWhat is the capital of Holy See (Vatican City)?"}],"back":[{"type":"markdown","content":"Vatican City"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Honduras](/library/flags/hn.svg)\n\nWhat is the capital of Honduras?"}],"back":[{"type":"markdown","content":"Tegucigalpa"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Hungary](/library/flags/hu.svg)\n\nWhat is the capital of Hungary?"}],"back":[{"type":"markdown","content":"Budapest"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Iceland](/library/flags/is.svg)\n\nWhat is the capital of Iceland?"}],"back":[{"type":"markdown","content":"Reykjavík"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of India](/library/flags/in.svg)\n\nWhat is the capital of India?"}],"back":[{"type":"markdown","content":"New Delhi"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Indonesia](/library/flags/id.svg)\n\nWhat is the capital of Indonesia?"}],"back":[{"type":"markdown","content":"Jakarta (Nusantara has not replaced it as capital)"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Iran](/library/flags/ir.svg)\n\nWhat is the capital of Iran?"}],"back":[{"type":"markdown","content":"Tehran"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Iraq](/library/flags/iq.svg)\n\nWhat is the capital of Iraq?"}],"back":[{"type":"markdown","content":"Baghdad"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Ireland](/library/flags/ie.svg)\n\nWhat is the capital of Ireland?"}],"back":[{"type":"markdown","content":"Dublin"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Israel](/library/flags/il.svg)\n\nWhat is the capital of Israel?"}],"back":[{"type":"markdown","content":"Jerusalem (Israel’s declared capital; its international status is disputed)"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Italy](/library/flags/it.svg)\n\nWhat is the capital of Italy?"}],"back":[{"type":"markdown","content":"Rome"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Jamaica](/library/flags/jm.svg)\n\nWhat is the capital of Jamaica?"}],"back":[{"type":"markdown","content":"Kingston"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Japan](/library/flags/jp.svg)\n\nWhat is the capital of Japan?"}],"back":[{"type":"markdown","content":"Tokyo"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Jordan](/library/flags/jo.svg)\n\nWhat is the capital of Jordan?"}],"back":[{"type":"markdown","content":"Amman"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Kazakhstan](/library/flags/kz.svg)\n\nWhat is the capital of Kazakhstan?"}],"back":[{"type":"markdown","content":"Astana"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Kenya](/library/flags/ke.svg)\n\nWhat is the capital of Kenya?"}],"back":[{"type":"markdown","content":"Nairobi"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Kiribati](/library/flags/ki.svg)\n\nWhat is the capital of Kiribati?"}],"back":[{"type":"markdown","content":"South Tarawa"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Kuwait](/library/flags/kw.svg)\n\nWhat is the capital of Kuwait?"}],"back":[{"type":"markdown","content":"Kuwait City"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Kyrgyzstan](/library/flags/kg.svg)\n\nWhat is the capital of Kyrgyzstan?"}],"back":[{"type":"markdown","content":"Bishkek"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Laos](/library/flags/la.svg)\n\nWhat is the capital of Laos?"}],"back":[{"type":"markdown","content":"Vientiane"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Latvia](/library/flags/lv.svg)\n\nWhat is the capital of Latvia?"}],"back":[{"type":"markdown","content":"Riga"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Lebanon](/library/flags/lb.svg)\n\nWhat is the capital of Lebanon?"}],"back":[{"type":"markdown","content":"Beirut"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Lesotho](/library/flags/ls.svg)\n\nWhat is the capital of Lesotho?"}],"back":[{"type":"markdown","content":"Maseru"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Liberia](/library/flags/lr.svg)\n\nWhat is the capital of Liberia?"}],"back":[{"type":"markdown","content":"Monrovia"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Libya](/library/flags/ly.svg)\n\nWhat is the capital of Libya?"}],"back":[{"type":"markdown","content":"Tripoli"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Liechtenstein](/library/flags/li.svg)\n\nWhat is the capital of Liechtenstein?"}],"back":[{"type":"markdown","content":"Vaduz"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Lithuania](/library/flags/lt.svg)\n\nWhat is the capital of Lithuania?"}],"back":[{"type":"markdown","content":"Vilnius"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Luxembourg](/library/flags/lu.svg)\n\nWhat is the capital of Luxembourg?"}],"back":[{"type":"markdown","content":"Luxembourg"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Madagascar](/library/flags/mg.svg)\n\nWhat is the capital of Madagascar?"}],"back":[{"type":"markdown","content":"Antananarivo"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Malawi](/library/flags/mw.svg)\n\nWhat is the capital of Malawi?"}],"back":[{"type":"markdown","content":"Lilongwe"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Malaysia](/library/flags/my.svg)\n\nWhat is the capital of Malaysia?"}],"back":[{"type":"markdown","content":"Kuala Lumpur"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Maldives](/library/flags/mv.svg)\n\nWhat is the capital of Maldives?"}],"back":[{"type":"markdown","content":"Malé"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Mali](/library/flags/ml.svg)\n\nWhat is the capital of Mali?"}],"back":[{"type":"markdown","content":"Bamako"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Malta](/library/flags/mt.svg)\n\nWhat is the capital of Malta?"}],"back":[{"type":"markdown","content":"Valletta"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Marshall Islands](/library/flags/mh.svg)\n\nWhat is the capital of Marshall Islands?"}],"back":[{"type":"markdown","content":"Majuro"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Mauritania](/library/flags/mr.svg)\n\nWhat is the capital of Mauritania?"}],"back":[{"type":"markdown","content":"Nouakchott"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Mauritius](/library/flags/mu.svg)\n\nWhat is the capital of Mauritius?"}],"back":[{"type":"markdown","content":"Port Louis"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Mexico](/library/flags/mx.svg)\n\nWhat is the capital of Mexico?"}],"back":[{"type":"markdown","content":"Mexico City"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Moldova](/library/flags/md.svg)\n\nWhat is the capital of Moldova?"}],"back":[{"type":"markdown","content":"Chișinău"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Monaco](/library/flags/mc.svg)\n\nWhat is the capital of Monaco?"}],"back":[{"type":"markdown","content":"Monaco"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Mongolia](/library/flags/mn.svg)\n\nWhat is the capital of Mongolia?"}],"back":[{"type":"markdown","content":"Ulaanbaatar"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Montenegro](/library/flags/me.svg)\n\nWhat is the capital of Montenegro?"}],"back":[{"type":"markdown","content":"Podgorica"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Morocco](/library/flags/ma.svg)\n\nWhat is the capital of Morocco?"}],"back":[{"type":"markdown","content":"Rabat"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Mozambique](/library/flags/mz.svg)\n\nWhat is the capital of Mozambique?"}],"back":[{"type":"markdown","content":"Maputo"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Myanmar](/library/flags/mm.svg)\n\nWhat is the capital of Myanmar?"}],"back":[{"type":"markdown","content":"Naypyidaw"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Namibia](/library/flags/na.svg)\n\nWhat is the capital of Namibia?"}],"back":[{"type":"markdown","content":"Windhoek"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Nauru](/library/flags/nr.svg)\n\nWhat is the capital of Nauru?"}],"back":[{"type":"markdown","content":"Yaren District (de facto; Nauru has no official capital)"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Nepal](/library/flags/np.svg)\n\nWhat is the capital of Nepal?"}],"back":[{"type":"markdown","content":"Kathmandu"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Netherlands](/library/flags/nl.svg)\n\nWhat is the capital of Netherlands?"}],"back":[{"type":"markdown","content":"Amsterdam (capital); The Hague is the seat of government"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of New Zealand](/library/flags/nz.svg)\n\nWhat is the capital of New Zealand?"}],"back":[{"type":"markdown","content":"Wellington"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Nicaragua](/library/flags/ni.svg)\n\nWhat is the capital of Nicaragua?"}],"back":[{"type":"markdown","content":"Managua"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Niger](/library/flags/ne.svg)\n\nWhat is the capital of Niger?"}],"back":[{"type":"markdown","content":"Niamey"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Nigeria](/library/flags/ng.svg)\n\nWhat is the capital of Nigeria?"}],"back":[{"type":"markdown","content":"Abuja"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of North Korea](/library/flags/kp.svg)\n\nWhat is the capital of North Korea?"}],"back":[{"type":"markdown","content":"Pyongyang"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of North Macedonia](/library/flags/mk.svg)\n\nWhat is the capital of North Macedonia?"}],"back":[{"type":"markdown","content":"Skopje"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Norway](/library/flags/no.svg)\n\nWhat is the capital of Norway?"}],"back":[{"type":"markdown","content":"Oslo"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Oman](/library/flags/om.svg)\n\nWhat is the capital of Oman?"}],"back":[{"type":"markdown","content":"Muscat"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Pakistan](/library/flags/pk.svg)\n\nWhat is the capital of Pakistan?"}],"back":[{"type":"markdown","content":"Islamabad"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Palau](/library/flags/pw.svg)\n\nWhat is the capital of Palau?"}],"back":[{"type":"markdown","content":"Ngerulmud"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Panama](/library/flags/pa.svg)\n\nWhat is the capital of Panama?"}],"back":[{"type":"markdown","content":"Panama City"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Papua New Guinea](/library/flags/pg.svg)\n\nWhat is the capital of Papua New Guinea?"}],"back":[{"type":"markdown","content":"Port Moresby"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Paraguay](/library/flags/py.svg)\n\nWhat is the capital of Paraguay?"}],"back":[{"type":"markdown","content":"Asunción"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Peru](/library/flags/pe.svg)\n\nWhat is the capital of Peru?"}],"back":[{"type":"markdown","content":"Lima"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Philippines](/library/flags/ph.svg)\n\nWhat is the capital of Philippines?"}],"back":[{"type":"markdown","content":"Manila"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Poland](/library/flags/pl.svg)\n\nWhat is the capital of Poland?"}],"back":[{"type":"markdown","content":"Warsaw"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Portugal](/library/flags/pt.svg)\n\nWhat is the capital of Portugal?"}],"back":[{"type":"markdown","content":"Lisbon"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Qatar](/library/flags/qa.svg)\n\nWhat is the capital of Qatar?"}],"back":[{"type":"markdown","content":"Doha"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Republic of the Congo](/library/flags/cg.svg)\n\nWhat is the capital of Republic of the Congo?"}],"back":[{"type":"markdown","content":"Brazzaville"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Romania](/library/flags/ro.svg)\n\nWhat is the capital of Romania?"}],"back":[{"type":"markdown","content":"Bucharest"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Russia](/library/flags/ru.svg)\n\nWhat is the capital of Russia?"}],"back":[{"type":"markdown","content":"Moscow"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Rwanda](/library/flags/rw.svg)\n\nWhat is the capital of Rwanda?"}],"back":[{"type":"markdown","content":"Kigali"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Saint Kitts and Nevis](/library/flags/kn.svg)\n\nWhat is the capital of Saint Kitts and Nevis?"}],"back":[{"type":"markdown","content":"Basseterre"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Saint Lucia](/library/flags/lc.svg)\n\nWhat is the capital of Saint Lucia?"}],"back":[{"type":"markdown","content":"Castries"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Saint Vincent and the Grenadines](/library/flags/vc.svg)\n\nWhat is the capital of Saint Vincent and the Grenadines?"}],"back":[{"type":"markdown","content":"Kingstown"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Samoa](/library/flags/ws.svg)\n\nWhat is the capital of Samoa?"}],"back":[{"type":"markdown","content":"Apia"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of San Marino](/library/flags/sm.svg)\n\nWhat is the capital of San Marino?"}],"back":[{"type":"markdown","content":"San Marino"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of São Tomé and Príncipe](/library/flags/st.svg)\n\nWhat is the capital of São Tomé and Príncipe?"}],"back":[{"type":"markdown","content":"São Tomé"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Saudi Arabia](/library/flags/sa.svg)\n\nWhat is the capital of Saudi Arabia?"}],"back":[{"type":"markdown","content":"Riyadh"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Senegal](/library/flags/sn.svg)\n\nWhat is the capital of Senegal?"}],"back":[{"type":"markdown","content":"Dakar"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Serbia](/library/flags/rs.svg)\n\nWhat is the capital of Serbia?"}],"back":[{"type":"markdown","content":"Belgrade"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Seychelles](/library/flags/sc.svg)\n\nWhat is the capital of Seychelles?"}],"back":[{"type":"markdown","content":"Victoria"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Sierra Leone](/library/flags/sl.svg)\n\nWhat is the capital of Sierra Leone?"}],"back":[{"type":"markdown","content":"Freetown"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Singapore](/library/flags/sg.svg)\n\nWhat is the capital of Singapore?"}],"back":[{"type":"markdown","content":"Singapore"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Slovakia](/library/flags/sk.svg)\n\nWhat is the capital of Slovakia?"}],"back":[{"type":"markdown","content":"Bratislava"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Slovenia](/library/flags/si.svg)\n\nWhat is the capital of Slovenia?"}],"back":[{"type":"markdown","content":"Ljubljana"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Solomon Islands](/library/flags/sb.svg)\n\nWhat is the capital of Solomon Islands?"}],"back":[{"type":"markdown","content":"Honiara"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Somalia](/library/flags/so.svg)\n\nWhat is the capital of Somalia?"}],"back":[{"type":"markdown","content":"Mogadishu"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of South Africa](/library/flags/za.svg)\n\nWhat is the capital of South Africa?"}],"back":[{"type":"markdown","content":"Pretoria (executive); Cape Town (legislative); Bloemfontein (judicial)"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of South Korea](/library/flags/kr.svg)\n\nWhat is the capital of South Korea?"}],"back":[{"type":"markdown","content":"Seoul"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of South Sudan](/library/flags/ss.svg)\n\nWhat is the capital of South Sudan?"}],"back":[{"type":"markdown","content":"Juba"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Spain](/library/flags/es.svg)\n\nWhat is the capital of Spain?"}],"back":[{"type":"markdown","content":"Madrid"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Sri Lanka](/library/flags/lk.svg)\n\nWhat is the capital of Sri Lanka?"}],"back":[{"type":"markdown","content":"Sri Jayawardenepura Kotte"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of State of Palestine](/library/flags/ps.svg)\n\nWhat is the capital of State of Palestine?"}],"back":[{"type":"markdown","content":"East Jerusalem (claimed capital); Ramallah is the administrative center"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Sudan](/library/flags/sd.svg)\n\nWhat is the capital of Sudan?"}],"back":[{"type":"markdown","content":"Khartoum"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Suriname](/library/flags/sr.svg)\n\nWhat is the capital of Suriname?"}],"back":[{"type":"markdown","content":"Paramaribo"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Sweden](/library/flags/se.svg)\n\nWhat is the capital of Sweden?"}],"back":[{"type":"markdown","content":"Stockholm"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Switzerland](/library/flags/ch.svg)\n\nWhat is the capital of Switzerland?"}],"back":[{"type":"markdown","content":"Bern"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Syria](/library/flags/sy.svg)\n\nWhat is the capital of Syria?"}],"back":[{"type":"markdown","content":"Damascus"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Tajikistan](/library/flags/tj.svg)\n\nWhat is the capital of Tajikistan?"}],"back":[{"type":"markdown","content":"Dushanbe"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Tanzania](/library/flags/tz.svg)\n\nWhat is the capital of Tanzania?"}],"back":[{"type":"markdown","content":"Dodoma"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Thailand](/library/flags/th.svg)\n\nWhat is the capital of Thailand?"}],"back":[{"type":"markdown","content":"Bangkok"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of The Gambia](/library/flags/gm.svg)\n\nWhat is the capital of The Gambia?"}],"back":[{"type":"markdown","content":"Banjul"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Timor-Leste](/library/flags/tl.svg)\n\nWhat is the capital of Timor-Leste?"}],"back":[{"type":"markdown","content":"Dili"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Togo](/library/flags/tg.svg)\n\nWhat is the capital of Togo?"}],"back":[{"type":"markdown","content":"Lomé"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Tonga](/library/flags/to.svg)\n\nWhat is the capital of Tonga?"}],"back":[{"type":"markdown","content":"Nukuʻalofa"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Trinidad and Tobago](/library/flags/tt.svg)\n\nWhat is the capital of Trinidad and Tobago?"}],"back":[{"type":"markdown","content":"Port of Spain"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Tunisia](/library/flags/tn.svg)\n\nWhat is the capital of Tunisia?"}],"back":[{"type":"markdown","content":"Tunis"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Türkiye](/library/flags/tr.svg)\n\nWhat is the capital of Türkiye?"}],"back":[{"type":"markdown","content":"Ankara"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Turkmenistan](/library/flags/tm.svg)\n\nWhat is the capital of Turkmenistan?"}],"back":[{"type":"markdown","content":"Ashgabat"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Tuvalu](/library/flags/tv.svg)\n\nWhat is the capital of Tuvalu?"}],"back":[{"type":"markdown","content":"Funafuti"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Uganda](/library/flags/ug.svg)\n\nWhat is the capital of Uganda?"}],"back":[{"type":"markdown","content":"Kampala"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Ukraine](/library/flags/ua.svg)\n\nWhat is the capital of Ukraine?"}],"back":[{"type":"markdown","content":"Kyiv"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of United Arab Emirates](/library/flags/ae.svg)\n\nWhat is the capital of United Arab Emirates?"}],"back":[{"type":"markdown","content":"Abu Dhabi"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of United Kingdom](/library/flags/gb.svg)\n\nWhat is the capital of United Kingdom?"}],"back":[{"type":"markdown","content":"London"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of United States](/library/flags/us.svg)\n\nWhat is the capital of United States?"}],"back":[{"type":"markdown","content":"Washington, D.C."}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Uruguay](/library/flags/uy.svg)\n\nWhat is the capital of Uruguay?"}],"back":[{"type":"markdown","content":"Montevideo"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Uzbekistan](/library/flags/uz.svg)\n\nWhat is the capital of Uzbekistan?"}],"back":[{"type":"markdown","content":"Tashkent"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Vanuatu](/library/flags/vu.svg)\n\nWhat is the capital of Vanuatu?"}],"back":[{"type":"markdown","content":"Port Vila"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Venezuela](/library/flags/ve.svg)\n\nWhat is the capital of Venezuela?"}],"back":[{"type":"markdown","content":"Caracas"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Vietnam](/library/flags/vn.svg)\n\nWhat is the capital of Vietnam?"}],"back":[{"type":"markdown","content":"Hanoi"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Yemen](/library/flags/ye.svg)\n\nWhat is the capital of Yemen?"}],"back":[{"type":"markdown","content":"Sana’a (constitutional capital); Aden has served as a temporary government seat"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Zambia](/library/flags/zm.svg)\n\nWhat is the capital of Zambia?"}],"back":[{"type":"markdown","content":"Lusaka"}]}},
+      {"content":{"schemaVersion":1,"front":[{"type":"markdown","content":"![Flag of Zimbabwe](/library/flags/zw.svg)\n\nWhat is the capital of Zimbabwe?"}],"back":[{"type":"markdown","content":"Harare"}]}}
+    ]
+  }
+]
